@@ -1,0 +1,6 @@
+{
+  "name": "Urban Air Quality Assistant",
+  "description": "Environmental intelligence dashboard for real-time urban air quality monitoring, spatial pollution mapping, Random Forest 24-hour AQI forecasting, historical analytics, and Gemini-powered atmospheric guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

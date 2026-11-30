@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Manrope', system-ui, sans-serif;
+    --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F7FC;
+    color: #181826;
+  }
+
+  .dark body {
+    background-color: #101019;
+    color: #F5F3FF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom Leaflet styling aligned with AIRSCAPE dark charcoal & purple palette */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+  background: #ECEAF6;
+}
+
+.leaflet-container .leaflet-tile {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.dark .leaflet-container {
+  background: #131320;
+}
+
+.dark .leaflet-tile-pane {
+  filter: invert(96%) hue-rotate(195deg) brightness(86%) contrast(94%) saturate(75%);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  box-shadow: 0 14px 36px rgba(16, 16, 25, 0.28) !important;
+  border: 1px solid #E2DFF0 !important;
+}
+
+.dark .leaflet-popup-content-wrapper,
+.dark .leaflet-popup-tip {
+  background-color: #191927 !important;
+  color: #F5F3FF !important;
+  border: 1px solid #303044 !important;
+}
+
+.dark .leaflet-control-zoom a {
+  background-color: #191927 !important;
+  color: #F5F3FF !important;
+  border-color: #303044 !important;
+}
+
+.dark .leaflet-control-zoom a:hover {
+  background-color: #202033 !important;
+  color: #A78BFA !important;
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(19, 19, 32, 0.88) !important;
+  color: #A1A1B5 !important;
+}
+
+.dark .leaflet-control-attribution a {
+  color: #A78BFA !important;
+}
