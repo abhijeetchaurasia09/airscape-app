@@ -3,7 +3,7 @@
 AIRSCAPE turns raw atmospheric data into understandable air-quality insights and
 practical health guidance for Delhi, Mumbai, Lucknow, Noida and Bengaluru (plus global city search).
 
-**Live demo:** https://ais-pre-hwxk5unqq4l6ehsd4mihvo-811329488559.asia-northeast1.run.app
+**Live demo:** Live demo:** https://urban-air-quality-assistant-2142.ai.studio
 
 ## Features
 - Modeled US AQI with pollutant breakdown (PM2.5, PM10, NO2, SO2, CO, O3)
